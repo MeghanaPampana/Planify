@@ -1,20 +1,93 @@
-# Planify
-A full-stack Project Management Tool using React js, Node.js, Express js and MongoDB.
+# Planify – Project Management Tool
 
-Planify: A Project Management Tool
+Planify is a full-stack project management application developed as a college project using **React.js, Node.js, Express.js, and MongoDB**.
 
-Effective planning is crucial for achieving goals and maintaining a competitive edge, which is why Planify has emerged as the solution of choice. Welcome to Planify, your comprehensive tool designed to simplify and enhance productivity across all aspects of project management. Planify embodies the motto "Art of Getting It Done", serving as your centralized resource for seamless project management.
+The project explores the development of a centralised platform for project planning and organisation, allowing users to manage projects, schedule activities, and maintain their profiles through an intuitive interface.
 
-Planify improves transparency, accountability, and efficiency by consolidating all project-related information in one accessible location. Additionally, it is visually appealing and very easy to use. Let Planify streamline your workflow, enhance efficiency, and ensure success at every stage of your project journey.
+## Features
 
-Planify offers a range of essential features for project management, including:
-   1. Registration and Login: Users can create accounts and securely log in to access the platform.
-   2. Calendar Integration: Planify includes a calendar feature to schedule tasks, milestones, and events related to projects.
-   3. Project Management:
-      1. Add Projects: Users can create new projects within the platform.
-      2. Edit Projects: Modify project details as needed to reflect changes.
-      3. Delete Projects: Remove projects from the system when they are completed or no longer relevant.
-   4. Profile Viewing: Users can view their profiles to manage personal information and preferences.
-These functionalities help streamline project planning, organization, and collaboration, making Planify a versatile tool for managing projects effectively.
+### User Authentication
+- User registration and login.
+- Individual user accounts.
 
-Demo Link: https://drive.google.com/file/d/1hWXOXnO5ZfRjCRDa-0j_zHl-TMV_5_o6/view?usp=sharing
+### Calendar Integration
+- Schedule tasks, milestones, and project-related events.
+- Organise activities using a calendar interface.
+
+### Project Management
+- **Add Projects:** Create new projects.
+- **Edit Projects:** Update project details.
+- **Delete Projects:** Remove projects when no longer needed.
+
+### User Profile
+- View personal profile information.
+- Manage user-related details and preferences.
+
+## Tech Stack
+
+- **Frontend:** React.js
+- **Backend:** Node.js, Express.js
+- **Database:** MongoDB
+
+## Getting Started
+
+### Dependency Management
+
+Frontend and backend dependencies are managed separately using npm.
+
+Run `npm install` inside each directory to install the dependencies listed in its `package.json`.
+
+The `node_modules/` directories and environment files are excluded from version control using `.gitignore`.
+
+### Prerequisites
+
+- Node.js and npm
+- MongoDB (local installation or MongoDB Atlas)
+- Git
+
+### Installation
+
+Clone the repository:
+
+```bash
+git clone https://github.com/MeghanaPampana/Planify.git
+cd Planify
+```
+
+### Backend Setup
+
+Navigate to the backend directory and install dependencies:
+
+```bash
+cd backend
+npm install
+```
+
+Configure the required environment variables for the backend, including the MongoDB connection string, if applicable.
+
+Start the backend using the appropriate npm script defined in `backend/package.json`.
+
+### Frontend Setup
+
+Open a separate terminal and navigate to the frontend directory:
+
+```bash
+cd Planify/frontend
+npm install
+```
+
+Start the frontend using the appropriate npm script defined in `frontend/package.json`.
+
+The frontend and backend should be running separately for the application to work.
+
+## Demo
+
+[View Planify Demo](https://drive.google.com/file/d/1hWXOXnO5ZfRjCRDa-0j_zHl-TMV_5_o6/view?usp=sharing)
+
+## Demo
+
+[View Planify Demo](https://drive.google.com/file/d/1hWXOXnO5ZfRjCRDa-0j_zHl-TMV_5_o6/view?usp=sharing)
+
+## Project Objective
+
+The objective of Planify was to apply full-stack web development concepts to build a project management application, integrating frontend development, backend APIs, database management, and user authentication.
